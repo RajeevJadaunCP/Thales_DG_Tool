@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DgProfiles xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<!--
+    One <Profile> per customer. Edit in Notepad and restart the tool.
+
+    Name              shown on screen
+    FilePrefix        PGP file names of this customer start with this
+    ScriptZipName     script zip used for this customer
+    McaIdColumn       MCA line split by ',' - which part holds ICCID + IMSI
+    McaIccidToken     that part split by ' ' - which token is the ICCID
+    McaImsiToken      that part split by ' ' - which token is the IMSI
+    IccidCompareLength  how many ICCID digits from the left are compared
+    McaImsiStrip      extra digits on the MCA IMSI that the CPD IMSI has not
+    ValidateFileNames true = also check the lot range and 01,02,03 sequence
+  -->
+
+	<Profile>
+		<Name>THALES JIO</Name>
+		<FilePrefix>RIL_</FilePrefix>
+		<ScriptZipName>Script_C1138885B_S1286594C.zip</ScriptZipName>
+		<McaIdColumn>6</McaIdColumn>
+		<McaIccidToken>0</McaIccidToken>
+		<McaImsiToken>1</McaImsiToken>
+		<IccidCompareLength>19</IccidCompareLength>
+		<McaImsiStrip>809</McaImsiStrip>
+		<BatchNumberToken>104</BatchNumberToken>
+		<BatchNumberLine>2</BatchNumberLine>
+		<ValidateFileNames>true</ValidateFileNames>
+	</Profile>
+
+	<Profile>
+		<Name>THALES VODA M2M</Name>
+		<FilePrefix>HES_</FilePrefix>
+		<ScriptZipName>Script_C1148036A_S1291227A.zip</ScriptZipName>
+		<McaIdColumn>9</McaIdColumn>
+		<McaIccidToken>0</McaIccidToken>
+		<McaImsiToken>1</McaImsiToken>
+		<IccidCompareLength>19</IccidCompareLength>
+		<BatchNumberToken>137</BatchNumberToken>
+		<BatchNumberLine>2</BatchNumberLine>
+		<ValidateFileNames>true</ValidateFileNames>
+	</Profile>
+
+	<Profile>
+		<Name>THALES VODA QUARTER</Name>
+		<FilePrefix>IDC_</FilePrefix>
+		<ScriptZipName>Script_C1148465C_S1299790B.zip</ScriptZipName>
+		<McaIdColumn>7</McaIdColumn>
+		<McaIccidToken>0</McaIccidToken>
+		<McaImsiToken>1</McaImsiToken>
+		<IccidCompareLength>19</IccidCompareLength>
+		<BatchNumberToken>137</BatchNumberToken>
+		<BatchNumberLine>2</BatchNumberLine>
+		<ValidateFileNames>true</ValidateFileNames>
+	</Profile>
+
+</DgProfiles>
